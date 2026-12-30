@@ -126,7 +126,7 @@
         <parent link="pelvis" />
         <child link="torso" />
         <axis xyz="0 0 1" />
-        <limit lower="1.3963" upper="-1.3963" effort="0" velocity="0" />
+        <limit lower="-1.3963" upper="1.3963" effort="0" velocity="0" />
     </joint>
 
     <link name="neck">
@@ -145,7 +145,7 @@
         <parent link="torso" />
         <child link="neck" />
         <axis xyz="0 0 1" />
-        <limit lower="1.3963" upper="-1.3963" effort="0" velocity="0" />
+        <limit lower="-1.3963" upper="1.3963" effort="0" velocity="0" />
     </joint>
 
     <link name="head">
@@ -164,7 +164,7 @@
         <parent link="neck" />
         <child link="head" />
         <axis xyz="0 1 0" />
-        <limit lower="0.4363" upper="-0.6982" effort="0" velocity="0" />
+        <limit lower="-0.6982" upper="0.4363" effort="0" velocity="0" />
     </joint>
 
     <link name="eyes" />
@@ -228,7 +228,7 @@
         <parent link="_left_shoulder_mount" />
         <child link="left_shoulder" />
         <axis xyz="0 1 0" />
-        <limit lower="1.0472" upper="-3.1416" effort="0" velocity="0" />
+        <limit lower="-3.1416" upper="1.0472" effort="0" velocity="0" />
     </joint>
 
     <link name="_right_shoulder_mount" />
@@ -255,7 +255,7 @@
         <parent link="_right_shoulder_mount" />
         <child link="right_shoulder" />
         <axis xyz="0 1 0" />
-        <limit lower="1.0472" upper="-3.1416" effort="0" velocity="0" />
+        <limit lower="-3.1416" upper="1.0472" effort="0" velocity="0" />
     </joint>
 
     <link name="left_upper_arm">
@@ -295,7 +295,7 @@
         <parent link="right_shoulder" />
         <child link="right_upper_arm" />
         <axis xyz="1 0 0" />
-        <limit lower="0.8727" upper="-0.6981" effort="0" velocity="0" />
+        <limit lower="-0.6981" upper="0.8727" effort="0" velocity="0" />
     </joint>
 
     <link name="left_elbow">
@@ -315,7 +315,7 @@
         <parent link="left_upper_arm" />
         <child link="left_elbow" />
         <axis xyz="0 1 0" />
-        <limit lower="0" upper="-1.0472" effort="0" velocity="0" />
+        <limit lower="-1.0472" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_elbow">
@@ -335,7 +335,7 @@
         <parent link="right_upper_arm" />
         <child link="right_elbow" />
         <axis xyz="0 1 0" />
-        <limit lower="0" upper="-1.0472" effort="0" velocity="0" />
+        <limit lower="-1.0472" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="left_lower_arm">
@@ -375,7 +375,7 @@
         <parent link="right_elbow" />
         <child link="right_lower_arm" />
         <axis xyz="1 0 0" />
-        <limit lower="1.9199" upper="0" effort="0" velocity="0" />
+        <limit lower="0" upper="1.9199" effort="0" velocity="0" />
     </joint>
 
     <link name="left_palm">
@@ -432,7 +432,7 @@
         <parent link="left_palm" />
         <child link="left_thumb_base" />
         <axis xyz="1 0 0" />
-        <limit lower="0" upper="-1.1" effort="0" velocity="0" />
+        <limit lower="-1.1" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_thumb_base">
@@ -547,7 +547,7 @@
         <parent link="left_palm" />
         <child link="left_index_base" />
         <axis xyz="1 0 0" />
-        <limit lower="0" upper="-1.1" effort="0" velocity="0" />
+        <limit lower="-1.1" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_index_base">
@@ -663,7 +663,7 @@
         <parent link="left_palm" />
         <child link="left_middle_base" />
         <axis xyz="1 0 0" />
-        <limit lower="0" upper="-1.1" effort="0" velocity="0" />
+        <limit lower="-1.1" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_middle_base">
@@ -779,7 +779,7 @@
         <parent link="left_palm" />
         <child link="left_ring_base" />
         <axis xyz="1 0 0" />
-        <limit lower="0" upper="-1.1" effort="0" velocity="0" />
+        <limit lower="-1.1" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_ring_base">
@@ -895,7 +895,7 @@
         <parent link="left_palm" />
         <child link="left_pinky_base" />
         <axis xyz="1 0 0" />
-        <limit lower="0" upper="-1.1" effort="0" velocity="0" />
+        <limit lower="-1.1" upper="0" effort="0" velocity="0" />
     </joint>
 
     <link name="right_pinky_base">
